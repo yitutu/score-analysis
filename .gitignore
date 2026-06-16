@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Output files (user-generated)
+*_standardized.json
+*_analysis.json
+charts/
+*_report.docx
+*_presentation.pptx
+
+# User-specific assets (school logos, etc.)
+assets/school_logo.png
+assets/report_template.docx
+
+# Example data with real information
+examples/real_*.json
